@@ -1,0 +1,59 @@
+{
+  "source_archive": "icynodes.zip",
+  "archive_sha256": "8a027d1ce486c77dc9fb8765f38bffc086b7da56d0be0269e8eaa4d2180c5997",
+  "original_creator": "Icekiub",
+  "files": [
+    {
+      "path": "__init__.py",
+      "sha256": "1726fa0def0cd66a475531d8a5b04341de6be0183a072635bd18af7940058b1a"
+    },
+    {
+      "path": "lmstudio_nodes.py",
+      "sha256": "8278449fa4fc05109412ae5c7bcf90680174eadb3a5465da90bff79fc51ee878"
+    },
+    {
+      "path": "nodes_image_loader.py",
+      "sha256": "2598e2a2616c3107d7e677d13a2b5a865fd1c03279bd853fe0562acbccb35094"
+    },
+    {
+      "path": "nodes_megapixel.py",
+      "sha256": "fd29939942698fc2acd042ac4ad10ea08d8095a7112d4497b72088094e540b73"
+    },
+    {
+      "path": "nodes_prompt_list.py",
+      "sha256": "c7373b7ebd2f05dd9f59970a87a3f47c75bc649d1c77ba3fe78060d877f0c442"
+    },
+    {
+      "path": "nodes_qwen3vl.py",
+      "sha256": "66c7044dcbdf82cf26c216528d3c912f5cfd8440d538213ea291018fe5620376"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "9abcd59ba9b87fa6fb516708c0eb37d32abdbc4093a1636fec9ae52233fbf11d"
+    },
+    {
+      "path": "README.md",
+      "sha256": "0daf98e0687cdfa9311799d5a5d99d605239ba8398ae73ce09f371a878b12ec1"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "c17e250f73da705e5b8a0ab3ae4e69d64fb0ef98821ca811d2db78eab960d2db"
+    },
+    {
+      "path": "server_routes_image_loader.py",
+      "sha256": "eb3bacacd79766a72447b4fdcce09950560c3829f9c962c069eb207f88059d75"
+    },
+    {
+      "path": "web/iclm_ui.js",
+      "sha256": "df13bbdc6deb58b3ae55b6e7746faa7523fb44fc9c2dd15b49a736f7366fd623"
+    },
+    {
+      "path": "web/icy_hider.js",
+      "sha256": "28e89c3b9e1843a32d409f8d9cd235ead92b0c41423b60331eb4c3c348f1f701"
+    },
+    {
+      "path": "web/icy_loader.js",
+      "sha256": "a39a327992bb8a5b52d2664dc402b2a5ca17c0d91dabf11fde08d88270ebf965"
+    }
+  ]
+}

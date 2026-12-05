@@ -1,0 +1,13 @@
+Unofficial IcyNodes installation mirror
+
+Original creator: Icekiub.
+This repository mirrors the source files from the creator-provided icynodes.zip
+so that ComfyUI and Modal can install the node pack with Git.
+The original Python files, web assets, README and package metadata are unchanged.
+This mirror is not the original creator's official repository.
+The supplied pyproject.toml declares the MIT license; original notices are retained.
+
+Source archive SHA-256:
+8a027d1ce486c77dc9fb8765f38bffc086b7da56d0be0269e8eaa4d2180c5997
+
+See SOURCE_MANIFEST.json for the hashes of the original files.
